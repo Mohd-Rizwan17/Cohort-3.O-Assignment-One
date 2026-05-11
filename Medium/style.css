@@ -1,0 +1,292 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  font-family: Arial, sans-serif;
+  background-color: #f0f2f5;
+}
+
+.container {
+  width: 100%;
+  height: 100%;
+  padding: 20px;
+}
+
+.content {
+  width: 100%;
+  height: 100%;
+  background-color: #fff;
+  border-radius: 30px;
+  border: 1px solid #e0e0e0;
+  overflow-y: auto;
+}
+
+/* --- Top Bar --- */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  margin-top: 10px;
+}
+
+.top-bar button,
+.sort-btn {
+  width: 45px;
+  height: 45px;
+  border-radius: 12px;
+  border: 1px solid #eee;
+  background-color: white;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+}
+
+.logo img {
+  height: 80px;
+  width: auto;
+}
+
+.menu-btn .bar {
+  width: 18px;
+  height: 1.9px;
+  background-color: #5d77a4;
+  margin: 2px 0;
+}
+
+/* --- Search & Filter Section --- */
+.search-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px;
+  margin-top: 20px;
+  gap: 20px;
+}
+
+.search-container {
+  position: relative;
+  flex: 1;
+  max-width: 400px;
+}
+
+.search-icon {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #aaa;
+}
+
+.search-input {
+  width: 100%;
+  padding: 14px 20px 14px 45px;
+  border-radius: 30px;
+  border: 1px solid #e3dfdf;
+  outline: none;
+  font-weight: bold;
+  box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.search-input::placeholder {
+  color: #aaa;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.filter-btn {
+  height: 45px;
+  padding: 0 20px;
+  border-radius: 25px;
+  border: 1px solid #eee;
+  background: white;
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  color: #555;
+  cursor: pointer;
+  font-weight: bold;
+  box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.sort-btn {
+  border-radius: 20px;
+  box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.sort-icon span {
+  display: block;
+  height: 2px;
+  background: #5d77a4;
+  margin: 2px 0;
+  border-radius: 2px;
+}
+.sort-icon span:nth-child(1) {
+  width: 15px;
+}
+.sort-icon span:nth-child(2) {
+  width: 10px;
+}
+.sort-icon span:nth-child(3) {
+  width: 5px;
+}
+
+.arrow-down {
+  border: solid #888;
+  border-width: 0 2px 2px 0;
+  display: inline-block;
+  padding: 3px;
+  transform: rotate(45deg);
+}
+
+/* Cards Grid Container */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(280px, 1fr)
+  ); /* Grid zyada behtar hai */
+  gap: 25px;
+  padding: 40px;
+  width: 100%;
+}
+
+/* Base Card Style */
+.card {
+  border-radius: 30px;
+  padding: 24px;
+  height: 380px; /* Height thodi badhayi taki content fit ho */
+  position: relative;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border: 1px solid #f0f0f0;
+}
+
+/* Background Colors & Gradients (As per original image) */
+.card-green {
+  background: linear-gradient(180deg, #f3faf5 0%, #ffffff 100%);
+  border-color: #e2f2e7;
+}
+.card-blue {
+  background: linear-gradient(180deg, #f3f7fa 0%, #ffffff 100%);
+  border-color: #e2eaf2;
+}
+.card-red {
+  background: linear-gradient(180deg, #faf4f3 0%, #ffffff 100%);
+  border-color: #f2e4e2;
+}
+.card-purple {
+  background: linear-gradient(180deg, #f6f3fa 0%, #ffffff 100%);
+  border-color: #eae2f2;
+}
+
+/* Header: ID, Element Icon, Heart */
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.card-header img {
+  width: 25px; /* Element icon size */
+  height: auto;
+  opacity: 0.8;
+}
+
+.id {
+  color: #a0aec0;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.heart-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: #cbd5e0;
+  font-size: 18px;
+  padding: 0;
+}
+
+/* Pokemon Image Area - Isse image badi aur center hogi */
+.pokemon-img {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 10px 0;
+}
+
+.pokemon-img img {
+  max-height: 180px; /* Image size badha di */
+  width: auto;
+  filter: drop-shadow(0 10px 15px rgba(0, 0, 0, 0.1));
+}
+
+/* Card Info */
+.card-info {
+  text-align: left;
+}
+
+.card-info h3 {
+  margin: 0 0 12px 0;
+  color: #2d3748;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.type-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 14px;
+  border-radius: 20px;
+  background: #fff;
+  border: 1px solid #eee;
+  font-size: 10px;
+  font-weight: 800;
+  color: #718096;
+}
+
+.type-icon img {
+  width: 14px;
+  margin-right: 6px;
+}
+.type-badge {
+  background: rgba(107, 245, 107, 0.24);
+}
+.type-badge p {
+  color: #91cd93;
+}
+
+/* Bottom Arrow Button */
+.arrow-btn {
+  position: absolute;
+  bottom: 24px;
+  right: 24px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid #edf2f7;
+  background: white;
+  color: #4a5568;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  cursor: pointer;
+}

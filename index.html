@@ -3,29 +3,53 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>Dashboard</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <div class="container">
-      <div class="content">
-        <img src="Pokemon-name.png" alt="image" class="pokemon" />
-        <p class="gen">POKEMON GEN I</p>
-        <h1 class="name">Pikachu</h1>
-        <p class="description">
-          Pikachu is an Electric-type Pokémon introduced in Generation I.
-          Pikachu are small, chubby, and incredibly cute mouse-like Pokémon.
-          They are almost completely covered by yellow fur.
-        </p>
-        <div class="line-date">
-          <img src="line.png" alt="" class="line" />
-          <p class="date">01/08</p>
+    <div class="carousel">
+      <div class="slides">
+        <div class="slide active">
+          <a href="../Assignment One/Easy/Pikachu.html">
+            <img src="../Assignment One/Easy/one.png" alt="" />
+          </a>
+          <div class="caption">
+            <h2>Easy Assignment</h2>
+            <p>Click to open first assignment</p>
+          </div>
         </div>
-        <img src="footer.png" alt="image" class="footer" />
-        <div class="image">
-          <img src="pikachu.png" alt="image not found" />
+
+        <div class="slide">
+          <a href="#soon">
+            <img src="../Assignment One/Medium/second.png" alt="" />
+          </a>
+          <div class="caption">
+            <h2>Medium Assignment</h2>
+            <p>Click to open second assignment</p>
+          </div>
+        </div>
+
+        <div class="slide">
+          <a href="#soon">
+            <img src="../Assignment One/Hard/third.png" alt="" />
+          </a>
+          <div class="caption">
+            <h2>Hard Assignment</h2>
+            <p>Click to open third assignment</p>
+          </div>
         </div>
       </div>
+
+      <button class="prev">&#10094;</button>
+      <button class="next">&#10095;</button>
+
+      <div class="dots">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
     </div>
+
+    <script src="script.js"></script>
   </body>
 </html>
