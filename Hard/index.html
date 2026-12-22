@@ -1,1 +1,79 @@
-<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f5f2ed"><title>loomé. — A cotton weave</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body><main class="shop-page"><header class="header"><a class="brand" href="#">loomé.</a><nav class="nav"><a href="#">Home</a><a class="current" href="#shop">Shop</a><a href="#collection">Collection</a><a href="#about">About</a><a href="#contact">Contact</a></nav><div class="header-actions"><button class="bag-button" aria-label="Shopping bag"><img src="Images/bag-notifiy.png" alt=""><span class="bag-count">2</span></button><button class="menu-button" aria-label="Open menu"><span></span><span></span></button></div></header><section class="product-layout" id="shop"><div class="product-copy"><div class="eyebrow"><span class="leaf"><img src="Images/leaf-logo.jpg" alt=""></span> NEW COLLECTION</div><h1>a cotton<br>weave</h1><span class="short-line"></span><p class="intro">Crafted from 100% organic cotton with<br class="desktop"> a soft, breathable feel. Perfect for all<br class="desktop"> seasons and everyday elegance.</p><div class="colors"><strong>colors</strong><button class="swatch olive active" data-color="Olive" aria-label="Olive color"></button><button class="swatch cream" data-color="Natural" aria-label="Natural color"></button><button class="swatch rose" data-color="Rose" aria-label="Rose color"></button></div><div class="details"><h3>Details <span>—</span></h3><p>Softly woven from organic cotton, this timeless twill scarf brings an effortless touch of texture to everyday dressing. Light, breathable and made to be loved season after season.</p></div><div class="qualities"><div><img src="Images/single-leaf.webp" alt=""><strong>Organic<br>Cotton</strong></div><div><img src="Images/leaf-logo.jpg" alt=""><strong>Soft &amp;<br>Lightweight</strong></div><div><img src="Images/handmade-logo.jpg" alt=""><strong>Handmade<br>Weave</strong></div></div></div><div class="vertical-label">cotton twill scarf</div><div class="gallery"><div class="main-photo"><img id="hero-image" src="Images/stylish-women.jpg" alt="Model wearing a soft cotton scarf"><span class="price">$488</span><span class="rating">Rating <b>★★★★★</b></span><button class="add-button"><img src="Images/bag-logo.jpg" alt=""><strong>Add to bag</strong></button></div><div class="thumbnails"><button class="thumb active" data-image="Images/stylish-women.jpg"><img src="Images/stylish-women.jpg" alt="Scarf styling"></button><button class="thumb" data-image="Images/woollen-photo.jpg"><img src="Images/woollen-photo.jpg" alt="Cotton fabric close up"></button><button class="thumb" data-image="Images/blend-image.jpg"><img src="Images/blend-image.jpg" alt="Natural woven textile"></button><button class="thumb" data-image="Images/flower-images.jpg"><img src="Images/flower-images.jpg" alt="Cotton plant"></button></div></div></section><section class="benefits"><div><span>♢</span><p><strong>Secure</strong><br>Payment</p></div><div><img src="Images/truck.jpg" alt=""><p><strong>Free Shipping</strong><br>Over $100</p></div><div><img src="Images/retrub-loader.jpg" alt=""><p><strong>Easy Returns</strong><br>30 Days</p></div></section><div class="notice" role="status"></div></main><script src="script.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f2ed">
+  <meta name="description" content="Discover the loomé cotton twill scarf — thoughtfully woven, soft and breathable.">
+  <title>loomé. — A cotton weave</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="shop-page">
+  <header class="header">
+    <a class="brand" href="#home" aria-label="loomé home">loomé.</a>
+    <nav class="nav" id="site-navigation" aria-label="Main navigation">
+      <a href="#home">Home</a><a class="current" href="#shop">Shop</a><a href="#collection">Collection</a><a href="#about">About</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="bag-button" type="button" aria-label="Shopping bag, 0 items">
+        <img src="Images/bag-notifiy.png" alt=""><span class="bag-count" aria-live="polite">0</span>
+      </button>
+      <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-navigation"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <section class="product-layout" id="shop">
+    <div class="product-copy">
+      <div class="eyebrow"><span class="leaf"><img src="Images/leaf-logo.jpg" alt=""></span> NEW COLLECTION</div>
+      <h1>a cotton<br>weave</h1><span class="short-line"></span>
+      <p class="intro">Crafted from 100% organic cotton with a soft, breathable feel. Perfect for all seasons and everyday elegance.</p>
+      <div class="colors" aria-label="Choose a product color">
+        <strong>colors</strong>
+        <button class="swatch olive active" type="button" data-color="Olive" aria-label="Olive color" aria-pressed="true"></button>
+        <button class="swatch cream" type="button" data-color="Natural" aria-label="Natural color" aria-pressed="false"></button>
+        <button class="swatch rose" type="button" data-color="Rose" aria-label="Rose color" aria-pressed="false"></button>
+        <span class="selected-color" aria-live="polite">Olive</span>
+      </div>
+      <div class="details"><h3>Details <span>—</span></h3><p>Softly woven from organic cotton, this timeless twill scarf brings an effortless touch of texture to everyday dressing. Light, breathable and made to be loved season after season.</p></div>
+      <div class="qualities">
+        <div><img src="Images/single-leaf.webp" alt=""><strong>Organic<br>Cotton</strong></div>
+        <div><img src="Images/leaf-logo.jpg" alt=""><strong>Soft &amp;<br>Lightweight</strong></div>
+        <div><img src="Images/handmade-logo.jpg" alt=""><strong>Handmade<br>Weave</strong></div>
+      </div>
+    </div>
+    <div class="vertical-label">cotton twill scarf</div>
+    <div class="gallery">
+      <div class="main-photo">
+        <img id="hero-image" src="Images/stylish-women.jpg" alt="Model wearing a soft cotton scarf">
+        <span class="price">$488</span><span class="rating">Rating <b aria-label="5 out of 5 stars">★★★★★</b></span>
+        <button class="add-button" type="button"><img src="Images/bag-logo.jpg" alt=""><strong>Add to bag</strong></button>
+      </div>
+      <div class="thumbnails" aria-label="Product photos">
+        <button class="thumb active" type="button" data-image="Images/stylish-women.jpg" aria-label="Show scarf styling photo" aria-pressed="true"><img src="Images/stylish-women.jpg" alt=""></button>
+        <button class="thumb" type="button" data-image="Images/woollen-photo.jpg" aria-label="Show fabric close-up" aria-pressed="false"><img src="Images/woollen-photo.jpg" alt=""></button>
+        <button class="thumb" type="button" data-image="Images/blend-image.jpg" aria-label="Show woven textile photo" aria-pressed="false"><img src="Images/blend-image.jpg" alt=""></button>
+        <button class="thumb" type="button" data-image="Images/flower-images.jpg" aria-label="Show cotton plant photo" aria-pressed="false"><img src="Images/flower-images.jpg" alt=""></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="benefits" id="collection" aria-label="Shopping benefits">
+    <div><span class="benefit-symbol">♢</span><p><strong>Secure</strong><br>Payment</p></div>
+    <div><img src="Images/truck.jpg" alt=""><p><strong>Free Shipping</strong><br>Over $100</p></div>
+    <div><img src="Images/retrub-loader.jpg" alt=""><p><strong>Easy Returns</strong><br>30 Days</p></div>
+  </section>
+
+  <section class="story-section" id="about">
+    <p class="section-kicker">THE LOOMÉ WAY</p><h2>Made to feel natural.</h2>
+    <p>Thoughtful materials, a timeless weave and everyday comfort. A considered little essential, made to be worn your way.</p>
+  </section>
+  <footer class="site-footer" id="contact"><a class="footer-brand" href="#home">loomé.</a><p>Questions about your order? <a href="mailto:hello@loome.example">Get in touch</a></p><a href="#shop">Back to shop ↑</a></footer>
+  <div class="notice" role="status" aria-live="polite"></div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
