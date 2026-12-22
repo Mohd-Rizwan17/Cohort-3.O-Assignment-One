@@ -1,181 +1,51 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
-    <link rel="stylesheet" href="style.css" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
-    />
-  </head>
-  <body>
-    <div class="container">
-      <div class="content">
-        <div class="top-bar">
-          <button class="menu-btn">
-            <span class="bar"></span>
-            <span class="bar"></span>
-            <span class="bar"></span>
-          </button>
-
-          <div class="logo">
-            <img src="Pokemon-name.png" alt="Pokemon" />
-          </div>
-
-          <button class="theme-btn">
-            <div class="sun-btn">☀️</div>
-          </button>
-        </div>
-
-        <div class="search-section">
-          <div class="search-container">
-            <span class="search-icon">
-              <i class="fa-solid fa-magnifying-glass" style="color: black"></i>
-            </span>
-            <input
-              type="text"
-              placeholder="Search for a Pokémon..."
-              class="search-input"
-            />
-          </div>
-
-          <div class="action-buttons">
-            <div class="filter-dropdown">
-              <button class="filter-btn">
-                Filter by types (1)
-                <span class="arrow-down"></span>
-              </button>
-            </div>
-
-            <button class="sort-btn">
-              <div class="sort-icon">
-                <span></span>
-                <span></span>
-                <span></span>
-              </div>
-            </button>
-          </div>
-        </div>
-        <div class="cards-grid">
-          <div class="card card-green">
-            <div class="card-header">
-              <div style="display: flex; flex-direction: column; gap: 5px">
-                <span class="id">#0908</span>
-                <img src="Elementleaf.png" alt="leaf" />
-              </div>
-              <button class="heart-btn">
-                <i class="fa-regular fa-heart"></i>
-              </button>
-            </div>
-
-            <div class="pokemon-img">
-              <img src="Meowscarada.png" alt="Meowscarada" />
-            </div>
-
-            <div class="card-info">
-              <h3>Meowscarada</h3>
-              <div class="type-badge">
-                <span class="type-icon"
-                  ><img src="Elementleaf.png" alt=""
-                /></span>
-                <p>GRASS</p>
-              </div>
-              <button class="arrow-btn">
-                <i class="fa-solid fa-arrow-right"></i>
-              </button>
-            </div>
-          </div>
-
-          <div class="card card-blue">
-            <div class="card-header">
-              <div style="display: flex; flex-direction: column; gap: 5px">
-                <span class="id">#0624</span>
-                <img src="Elementmetal.png" alt="leaf" />
-              </div>
-              <button class="heart-btn">
-                <i class="fa-regular fa-heart"></i>
-              </button>
-            </div>
-
-            <div class="pokemon-img">
-              <img src="Pawniard.png" alt="Meowscarada" />
-            </div>
-
-            <div class="card-info">
-              <h3>Pawniard</h3>
-              <div class="type-badge">
-                <span class="type-icon"
-                  ><img src="Elementmetal.png" alt=""
-                /></span>
-                <p>DARK / STEEL</p>
-              </div>
-              <button class="arrow-btn">
-                <i class="fa-solid fa-arrow-right"></i>
-              </button>
-            </div>
-          </div>
-
-          <div class="card card-red">
-            <div class="card-header">
-              <div style="display: flex; flex-direction: column; gap: 5px">
-                <span class="id">#0229</span>
-                <img src="Elementfire.png" alt="leaf" />
-              </div>
-              <button class="heart-btn">
-                <i class="fa-regular fa-heart"></i>
-              </button>
-            </div>
-
-            <div class="pokemon-img">
-              <img src="Houndoom.png" alt="Meowscarada" />
-            </div>
-
-            <div class="card-info">
-              <h3>Houndoom</h3>
-              <div class="type-badge">
-                <span class="type-icon"
-                  ><img src="Elementfire.png" alt=""
-                /></span>
-                <p>DARK / FIRE</p>
-              </div>
-              <button class="arrow-btn">
-                <i class="fa-solid fa-arrow-right"></i>
-              </button>
-            </div>
-          </div>
-
-          <div class="card card-purple">
-            <div class="card-header">
-              <div style="display: flex; flex-direction: column; gap: 5px">
-                <span class="id">#0686</span>
-                <img src="Elementwater.png" alt="leaf" />
-              </div>
-              <button class="heart-btn">
-                <i class="fa-regular fa-heart"></i>
-              </button>
-            </div>
-
-            <div class="pokemon-img">
-              <img src="Inkay.png" alt="Meowscarada" />
-            </div>
-
-            <div class="card-info">
-              <h3>Inkay</h3>
-              <div class="type-badge">
-                <span class="type-icon"
-                  ><img src="Elementwater.png" alt=""
-                /></span>
-                <p>DARK / PSYCHIC</p>
-              </div>
-              <button class="arrow-btn">
-                <i class="fa-solid fa-arrow-right"></i>
-              </button>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </body>
-</html>
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f3f4ff"><title>Pokémon Explorer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container"><main class="content">
+<header class="top-bar">
+<button class="icon-btn menu-btn" aria-label="Open menu"><span></span><span></span><span></span></button>
+<a class="logo" href="#" aria-label="Pokémon home"><img src="Pokemon-name.png" alt="Pokémon"></a>
+<button class="icon-btn theme-btn" aria-label="Toggle theme"><i class="fa-regular fa-sun"></i></button>
+</header>
+<section class="search-section">
+<label class="search-container"><i class="fa-solid fa-magnifying-glass search-icon"></i><input type="search" placeholder="Search for a Pokémon..." class="search-input" aria-label="Search Pokémon"></label>
+<div class="action-buttons">
+<div class="filter-dropdown"><button class="filter-btn" aria-expanded="false">Filter by types <span class="filter-count">(1)</span><i class="fa-solid fa-chevron-down"></i></button>
+<div class="filter-menu"><button data-filter="all" class="selected">All types</button><button data-filter="grass">Grass</button><button data-filter="steel">Steel</button><button data-filter="fire">Fire</button><button data-filter="water">Water</button><button data-filter="favorites">Favorites</button></div></div>
+<button class="icon-btn sort-btn" aria-label="Sort Pokémon" title="Sort A–Z"><i class="fa-solid fa-arrow-down-a-z"></i></button>
+</div></section>
+<section class="cards-grid" aria-label="Pokémon collection">
+<article class="card card-green" data-name="Meowscarada" data-type="grass" data-number="0908">
+<div class="card-header"><div class="card-id"><span class="id">#0908</span><img src="Elementleaf.png" alt="Grass type"></div><button class="heart-btn" aria-label="Add Meowscarada to favorites"><i class="fa-regular fa-heart"></i></button></div>
+<div class="pokemon-img"><img src="Meowscarada.png" alt="Meowscarada"></div>
+<div class="card-info"><h2>Meowscarada</h2><span class="type-badge"><img src="Elementleaf.png" alt="">GRASS</span><button class="arrow-btn" aria-label="View Meowscarada details"><i class="fa-solid fa-arrow-right"></i></button></div></article>
+<article class="card card-blue" data-name="Pawniard" data-type="steel" data-number="0624">
+<div class="card-header"><div class="card-id"><span class="id">#0624</span><img src="Elementmetal.png" alt="Steel type"></div><button class="heart-btn" aria-label="Add Pawniard to favorites"><i class="fa-regular fa-heart"></i></button></div>
+<div class="pokemon-img"><img src="Pawniard.png" alt="Pawniard"></div>
+<div class="card-info"><h2>Pawniard</h2><span class="type-badge"><img src="Elementmetal.png" alt="">DARK / STEEL</span><button class="arrow-btn" aria-label="View Pawniard details"><i class="fa-solid fa-arrow-right"></i></button></div></article>
+<article class="card card-red" data-name="Houndoom" data-type="fire" data-number="0229">
+<div class="card-header"><div class="card-id"><span class="id">#0229</span><img src="Elementfire.png" alt="Fire type"></div><button class="heart-btn" aria-label="Add Houndoom to favorites"><i class="fa-regular fa-heart"></i></button></div>
+<div class="pokemon-img"><img src="Houndoom.png" alt="Houndoom"></div>
+<div class="card-info"><h2>Houndoom</h2><span class="type-badge"><img src="Elementfire.png" alt="">DARK / FIRE</span><button class="arrow-btn" aria-label="View Houndoom details"><i class="fa-solid fa-arrow-right"></i></button></div></article>
+<article class="card card-purple" data-name="Inkay" data-type="water" data-number="0686">
+<div class="card-header"><div class="card-id"><span class="id">#0686</span><img src="Elementwater.png" alt="Water type"></div><button class="heart-btn" aria-label="Add Inkay to favorites"><i class="fa-regular fa-heart"></i></button></div>
+<div class="pokemon-img"><img src="Inkay.png" alt="Inkay"></div>
+<div class="card-info"><h2>Inkay</h2><span class="type-badge"><img src="Elementwater.png" alt="">DARK / PSYCHIC</span><button class="arrow-btn" aria-label="View Inkay details"><i class="fa-solid fa-arrow-right"></i></button></div></article>
+</section>
+<section class="feature-strip" aria-label="Pokémon features">
+<div class="feature"><span class="feature-icon blue"><i class="fa-solid fa-rotate"></i></span><div><strong>Explore</strong><p>Discover all your<br>favorite Pokémon</p></div></div>
+<div class="feature"><span class="feature-icon green"><i class="fa-solid fa-leaf"></i></span><div><strong>Filter</strong><p>Find Pokémon by<br>types and abilities</p></div></div>
+<div class="feature"><span class="feature-icon yellow"><i class="fa-solid fa-star"></i></span><div><strong>Collection</strong><p>Save and manage<br>your collection</p></div></div>
+<div class="feature"><span class="feature-icon purple"><i class="fa-solid fa-trophy"></i></span><div><strong>Stats</strong><p>View stats and learn<br>about Pokémon</p></div></div>
+</section>
+<footer class="page-footer"><span class="pokeball-mark"><i class="fa-regular fa-circle"></i></span><p>© 2024 Pokémon. All rights reserved.</p></footer>
+<div class="toast" role="status" aria-live="polite"></div>
+</main></div><script src="script.js"></script>
+</body></html>
